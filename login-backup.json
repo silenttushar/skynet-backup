@@ -1,7 +1,7 @@
 {
   "app": "skynet-billing-login-backup",
   "version": 2,
-  "savedAt": "2026-12-06T19:55:02.556Z",
+  "savedAt": "2026-12-06T20:07:26.381Z",
   "users": [
     {
       "id": 102,
@@ -11,6 +11,33 @@
       "active": true,
       "salt": "2krMwU140LL9hKQMyeL8Kg==",
       "hash": "2Onw5zO/5IbGoxzCEB5+PXT2STOIn/KXLxA9fsiQ21o="
+    },
+    {
+      "id": 1003,
+      "name": "Suhag",
+      "username": "skynet@main",
+      "role": "reseller",
+      "active": true,
+      "salt": "+nODQmOUl4TDM0msq7rLtw==",
+      "hash": "qin3NHZtCS4OKX9mFDPSOQ42E9OOW7JDtjnmvOcoiDE=",
+      "perms": {
+        "viewList": true,
+        "viewSearch": true,
+        "add": true,
+        "bill": true,
+        "onu": true,
+        "sms": true,
+        "report": true
+      },
+      "scope": {
+        "districts": [
+          "মৌলভীবাজার"
+        ],
+        "thanas": [
+          "শ্রীমঙ্গল"
+        ],
+        "areas": []
+      }
     }
   ]
 }
