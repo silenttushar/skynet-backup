@@ -1,7 +1,7 @@
 {
   "app": "skynet-billing-login-backup",
   "version": 2,
-  "savedAt": "2026-12-07T05:42:54.017Z",
+  "savedAt": "2026-12-07T05:44:17.874Z",
   "users": [
     {
       "id": 102,
@@ -35,6 +35,33 @@
         ],
         "thanas": [
           "শ্রীমঙ্গল"
+        ],
+        "areas": []
+      }
+    },
+    {
+      "id": 1004,
+      "name": "Himel",
+      "username": "himel@skynet",
+      "role": "reseller",
+      "active": true,
+      "salt": "etNN8EAO1mkVlXJsrBOosQ==",
+      "hash": "E7Tm6bo6evmRMc0f3poNbtoxAwmFkTSKP1q7a5MJXMw=",
+      "perms": {
+        "viewList": true,
+        "viewSearch": true,
+        "add": true,
+        "bill": true,
+        "onu": true,
+        "sms": true,
+        "report": true
+      },
+      "scope": {
+        "districts": [
+          "সুনামগঞ্জ"
+        ],
+        "thanas": [
+          "দোয়ারাবাজার"
         ],
         "areas": []
       }
